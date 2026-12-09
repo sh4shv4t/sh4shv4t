@@ -22,6 +22,8 @@
 
 CSE undergrad. I build across **AI/ML systems, distributed backends, and developer tooling** in **Python, Go, JavaScript/TypeScript, and C++**. I've accumulated **~1 YOE** across roles like ML Engineer, AI Engineer, and Python Developer Intern, earned **multiple hackathon wins**, contributed to open-source projects like **Kubeflow, vLLM, AIBrix, and Cortex**, and do research on **LLM inference, safety, alignment, and reasoning monitorability**.
 
+I want to work on things that push the frontier of a field, or build systems that people will actually use in their daily lives.
+
 ---
 
 ### Experience
@@ -88,17 +90,13 @@ CSE undergrad. I build across **AI/ML systems, distributed backends, and develop
 
 ### Live GitHub Metrics & Languages
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sh4shv4t&theme=synthwave" width="100%" alt="Profile Summary & Contributions" />
-</div>
-
 <table align="center">
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sh4shv4t&theme=synthwave&hide_border=true" width="100%" alt="Active Days & Streaks" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sh4shv4t&theme=github_dark" width="100%" alt="GitHub Stats" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh4shv4t&theme=synthwave" width="100%" alt="Languages Breakdown" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh4shv4t&theme=github_dark" width="100%" alt="Languages Breakdown" />
     </td>
   </tr>
 </table>

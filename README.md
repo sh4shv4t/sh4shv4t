@@ -16,7 +16,7 @@
 
 </div>
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### About Me
 
@@ -24,7 +24,7 @@ CSE undergrad. I build across **AI/ML systems, distributed backends, and develop
 
 I want to work on things that push the frontier of a field, or build systems that people will actually use in their daily lives.
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Experience
 
@@ -35,12 +35,12 @@ I want to work on things that push the frontier of a field, or build systems tha
 * **Enterprise LLM automation & real-time ASL translation** (Zimetrics, x2)
 * **Legal-tech RAG integrations & backend audits** (Cornelia Legal AI)
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Open Source Contributions
 
 | Project | Highlights |
-| :--- | :--- |
+| :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> |
 | **Kubeflow Pipelines** (`#12770`, `#13085`) | Led the build-system migration from `pip`/`setup.py` to `uv` workspaces (~7.5 months, 80 commits, 190+ file changes): CI triggers, Dockerfiles, and codegen cleanup. |
 | **vLLM & AIBrix** (`#68789`, `#3573`, `#3720`) | Cleaned up deprecated engine flags in `vLLM`; refactored gateway helpers into `auth`, `modelclaim`, and `inflight` packages and expanded unit tests in `AIBrix`. |
 | **Kubeflow Trainer & Website** (`#4493`, `#4502`, `#4301`) | Fixed `uv` test environment isolation, addressed `OptimizationJob` deletion reconciliation, and added Mermaid architecture diagrams to local execution docs. |
@@ -48,12 +48,12 @@ I want to work on things that push the frontier of a field, or build systems tha
 | **OpenImageIO** (`#5019`) | Implemented a `--dark` mode flag and custom Qt Fusion palette for `iv` in Academy Software Foundation's OpenImageIO. |
 | **Agent Learning Bench** (`#5`, `#14`) | Contributed a continual-learning programming-language evaluation task and baseline isolation fixes. |
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Featured Projects
 
 | Project | What it is | Stack |
-| :--- | :--- | :--- |
+| :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> |
 | **[inference-forge](https://github.com/sh4shv4t/inference-forge)** | Fault-tolerant async batch inference pipeline with hand-rolled circuit breaker, jittered backoff, Redis `SETNX` deduplication, and SSE progress streaming. | Python, FastAPI, Redis, Prometheus |
 | **[DistriChat](https://github.com/sh4shv4t/DistriChat)** | Distributed session routing engine using a thread-safe consistent hash ring with weighted virtual nodes, L1/L2 LRU cache, and sticky-session failover. | Go, gRPC, Protobuf |
 | **[RyFlow](https://github.com/sh4shv4t/RyFlow)** | Offline-first P2P AI collaboration workspace with Y.js CRDTs over WebRTC and local LLMs (AMD ROCm). AMD Slingshot 2026 winning project. | Electron, React, WebRTC, SQLite |
@@ -63,7 +63,7 @@ I want to work on things that push the frontier of a field, or build systems tha
 | **[SonicSig](https://github.com/sh4shv4t/SonicSig)** | Hybrid audio recognition system pairing 100K+ spectral peak hashes per track with YAMNet embeddings for sub-2s lookups (95% accuracy). | Python, Flask, YAMNet |
 | **[LLM-Visibility-Optimization-Tool](https://github.com/sh4shv4t/LLM-Visibility-Optimization-Tool)** | Full stack, private RAG ingestion simulator that benchmarks website readability for AI agents. | Python |
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Research & Publications
 
@@ -75,7 +75,7 @@ I want to work on things that push the frontier of a field, or build systems tha
   * *An Understanding of Machine Unlearning*
   * *An Overview of Start-to-End Video Diffusion Models*
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Achievements
 
@@ -86,17 +86,10 @@ I want to work on things that push the frontier of a field, or build systems tha
 * **Hindustan Times Scholarship:** Recipient for academic and extracurricular excellence.
 * **Competitive Programming & Academics:** 400+ problems on LeetCode, 150+ problems on Codeforces; Ranked Top 5 in college batch.
 
----
+<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div>
 
 ### Live GitHub Metrics & Languages
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sh4shv4t&theme=github_dark" width="100%" alt="GitHub Stats" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sh4shv4t&theme=github_dark" width="100%" alt="Languages Breakdown" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/hud-stats.svg" width="100%" alt="System Telemetry & Languages" />
+</div>

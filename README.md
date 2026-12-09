@@ -40,7 +40,7 @@ I want to work on things that push the frontier of a field, or build systems tha
 ### Open Source Contributions
 
 | Project | Highlights |
-| :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> |
+| :--- | :--- |
 | **Kubeflow Pipelines** (`#12770`, `#13085`) | Led the build-system migration from `pip`/`setup.py` to `uv` workspaces (~7.5 months, 80 commits, 190+ file changes): CI triggers, Dockerfiles, and codegen cleanup. |
 | **vLLM & AIBrix** (`#68789`, `#3573`, `#3720`) | Cleaned up deprecated engine flags in `vLLM`; refactored gateway helpers into `auth`, `modelclaim`, and `inflight` packages and expanded unit tests in `AIBrix`. |
 | **Kubeflow Trainer & Website** (`#4493`, `#4502`, `#4301`) | Fixed `uv` test environment isolation, addressed `OptimizationJob` deletion reconciliation, and added Mermaid architecture diagrams to local execution docs. |
@@ -53,7 +53,7 @@ I want to work on things that push the frontier of a field, or build systems tha
 ### Featured Projects
 
 | Project | What it is | Stack |
-| :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> | :<div align="center"><img src="./assets/hud-divider.svg" width="100%" alt="" /></div> |
+| :--- | :--- | :--- |
 | **[inference-forge](https://github.com/sh4shv4t/inference-forge)** | Fault-tolerant async batch inference pipeline with hand-rolled circuit breaker, jittered backoff, Redis `SETNX` deduplication, and SSE progress streaming. | Python, FastAPI, Redis, Prometheus |
 | **[DistriChat](https://github.com/sh4shv4t/DistriChat)** | Distributed session routing engine using a thread-safe consistent hash ring with weighted virtual nodes, L1/L2 LRU cache, and sticky-session failover. | Go, gRPC, Protobuf |
 | **[RyFlow](https://github.com/sh4shv4t/RyFlow)** | Offline-first P2P AI collaboration workspace with Y.js CRDTs over WebRTC and local LLMs (AMD ROCm). AMD Slingshot 2026 winning project. | Electron, React, WebRTC, SQLite |

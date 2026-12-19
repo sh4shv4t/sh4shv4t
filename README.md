@@ -91,5 +91,5 @@ I want to work on things that push the frontier of a field, or build systems tha
 ### Live GitHub Metrics & Languages
 
 <div align="center">
-  <img src="./assets/hud-stats.svg" width="100%" alt="System Telemetry & Languages" />
+  <img src="./assets/cyberpunk-stats.svg" width="100%" alt="System Telemetry & Languages" />
 </div>
